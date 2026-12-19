@@ -84,18 +84,6 @@ Research focused on Banglish natural language processing, multi-level hate speec
 **Programming & Tools**
 - C, C++, Java, Python, Git, GitHub, Docker, Figma
 
-## 🎓 Education
-
-**B.Sc. in Computer Science and Engineering**  
-Green University of Bangladesh
-
-**HSC — Science**  
-Uttara High School & College · 2021 · GPA: 4.92/5.00
-
-**SSC — Science**  
-Tongi Pilot High School · 2019 · GPA: 4.67/5.00
-
-**Award:** Dean’s Award, Green University of Bangladesh · Spring 2026
 
 ## 📫 Contact
 
