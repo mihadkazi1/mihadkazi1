@@ -51,6 +51,13 @@ _Dec 2026 – Present · Remote_
 | **Plant Disease Detection AI** | Machine-learning project for identifying plant diseases from images. | Python, Pandas, Machine Learning · [GitHub](https://github.com/mihadkazi1/Plant-Disease-Detection-AI-System) |
 | **Finix Website Clone** | Responsive financial services website recreation with interactive navigation and UI elements. | HTML, CSS, Bootstrap, JavaScript · [GitHub](https://github.com/mihadkazi1/mihad-finix-website) |
 | **Canvas Interactive Website** | Interactive website featuring typing effects, scroll animations, and dynamic counters. | HTML, CSS, JavaScript, jQuery · [GitHub](https://github.com/mihadkazi1/mihad-canvas-website) |
+| **Nike Store E-Commerce** | Team-built e-commerce website replica with a functional backend. | HTML, CSS, JavaScript, PHP, MySQL · [GitHub](https://github.com/taher-dev/nike-web-programming-project) |
+
+### Other Projects & Research Work
+
+- **GreenMind** — AI-powered agriculture question-answering assistant.
+- **PothIQ AI — Smart Dhaka Transit** — Smart transit-focused project.
+- **KarmaCheck** — Decentralized trust and reputation system concept.
 
 > **IUB Lost & Found note:** This is an independent student demonstration project, not an official IUB service.
 
@@ -81,6 +88,14 @@ Research focused on Banglish natural language processing, multi-level hate speec
 
 **B.Sc. in Computer Science and Engineering**  
 Green University of Bangladesh
+
+**HSC — Science**  
+Uttara High School & College · 2021 · GPA: 4.92/5.00
+
+**SSC — Science**  
+Tongi Pilot High School · 2019 · GPA: 4.67/5.00
+
+**Award:** Dean’s Award, Green University of Bangladesh · Spring 2026
 
 ## 📫 Contact
 
