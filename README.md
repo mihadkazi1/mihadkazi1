@@ -49,6 +49,8 @@ _Dec 2026 – Present · Remote_
 | **Echoes of Sonargaon — The Cursed Guardian** | Browser-based WebAR experience with image-target tracking and interactive 3D storytelling. | 8th Wall, TypeScript · [GitHub](https://github.com/mihadkazi1/echoes-of-sonargaon-webar) |
 | **IUB Lost & Found** | Full-stack platform for students to report, search, and manage lost and found items, with authentication and admin controls. | React, TypeScript, FastAPI, PostgreSQL, JWT · [Live Demo](https://2330841-maishatul-findit.vercel.app/) · [GitHub](https://github.com/maishatuljikri/2330841-maishatul-FindIt-) |
 | **Plant Disease Detection AI** | Machine-learning project for identifying plant diseases from images. | Python, Pandas, Machine Learning · [GitHub](https://github.com/mihadkazi1/Plant-Disease-Detection-AI-System) |
+| **Finix Website Clone** | Responsive financial services website recreation with interactive navigation and UI elements. | HTML, CSS, Bootstrap, JavaScript · [GitHub](https://github.com/mihadkazi1/mihad-finix-website) |
+| **Canvas Interactive Website** | Interactive website featuring typing effects, scroll animations, and dynamic counters. | HTML, CSS, JavaScript, jQuery · [GitHub](https://github.com/mihadkazi1/mihad-canvas-website) |
 
 > **IUB Lost & Found note:** This is an independent student demonstration project, not an official IUB service.
 
@@ -56,7 +58,7 @@ _Dec 2026 – Present · Remote_
 
 **Thesis:** _An Explainable Hierarchical Transformer Framework for Multi-Level Hate Speech Classification from Banglish Code-Mixed Social Media Comments._
 
-Successfully defended in September 2026. Research focused on Banglish NLP, transformer-based classification, ensemble learning, and Explainable AI.
+Research focused on Banglish natural language processing, multi-level hate speech classification, transformer-based modeling, and explainability.
 
 ## 🛠️ Technologies & Tools
 
@@ -85,8 +87,9 @@ Green University of Bangladesh
 - **Portfolio:** [mihadkazi.me](https://mihadkazi.me)
 - **LinkedIn:** [linkedin.com/in/mihadkazi1](https://www.linkedin.com/in/mihadkazi1/)
 - **Email:** [mihadkazi1@gmail.com](mailto:mihadkazi1@gmail.com)
+- **Phone:** [+880 1624-875270](tel:+8801624875270)
 - **GitHub:** [github.com/mihadkazi1](https://github.com/mihadkazi1)
-- **CV:** [Request my latest CV](mailto:mihadkazi1@gmail.com?subject=CV%20Request)
+- **CV:** [Request my latest CV by email](mailto:mihadkazi1@gmail.com?subject=CV%20Request)
 
 ---
 
