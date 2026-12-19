@@ -9,7 +9,7 @@ I enjoy building interactive 3D experiences with **Unity and C#**, developing We
 <p align="left">
   <a href="https://mihadkazi.me"><img src="https://img.shields.io/badge/Portfolio-mihadkazi.me-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mihadkazi1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mihadkazi1@gmail.com?subject=CV%20Request"><img src="https://img.shields.io/badge/Request%20CV-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Request CV"></a>
+  <a href="https://raw.githubusercontent.com/mihadkazi1/mihad-dev/main/public/cv/Kazi%20Saqlain%20Mihad%20CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-PDF-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Download CV"></a>
   <a href="https://github.com/mihadkazi1"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
@@ -92,7 +92,7 @@ Research focused on Banglish natural language processing, multi-level hate speec
 - **Email:** [mihadkazi1@gmail.com](mailto:mihadkazi1@gmail.com)
 - **Phone:** [+880 1624-875270](tel:+8801624875270)
 - **GitHub:** [github.com/mihadkazi1](https://github.com/mihadkazi1)
-- **CV:** [Request my latest CV by email](mailto:mihadkazi1@gmail.com?subject=CV%20Request)
+- **CV:** [Download my CV](https://raw.githubusercontent.com/mihadkazi1/mihad-dev/main/public/cv/Kazi%20Saqlain%20Mihad%20CV.pdf)
 
 ---
 
